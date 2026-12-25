@@ -1,0 +1,16 @@
+{
+  "name": "ExperimentLane",
+  "short_name": "ExperimentLane",
+  "description": "AI experiment interpretation for retail brands and multi-location service businesses. ExperimentLane helps teams design fair comparison groups, checks experiment assumptions, estimates the effect of a promotion with appropriate statistical methods and explains the uncertainty in plain language.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f4eee4",
+  "theme_color": "#f4eee4",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}
